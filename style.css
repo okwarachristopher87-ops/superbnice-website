@@ -1,0 +1,524 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgb(72, 72, 74), rgb(72, 72, 74)), url('homefill.png');
+    background-position: center;
+    background-size: contain;
+    position: relative;
+    background-blend-mode: multiply;
+
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+    nav img {
+        margin-top: -10px;
+        width: 100px;
+        height: auto;
+        margin-left: -25px;
+        padding-bottom: 0px;
+        border-bottom:2px solid #fff;
+        padding-bottom:5px;
+        box-shadow: 0 4px 6px
+        rgba(0,0,0,0.4);
+    }
+.nav-links{
+    flex: 1;
+    text-align: right;
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px 1px;
+    position: relative;
+    padding-right: -30px;
+}
+    .nav-links ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight:bold;
+        font-family: Calibri;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 10px;
+        padding-left: 10px;
+        border-radius: 10px;
+        margin-left: 1px;
+        margin-right: 1px
+        
+    }
+    .nav-links ul li::after{
+        content:'';
+        width:0%;
+        height:2px;
+        background: #c3d2fc;
+        display:block;
+        margin:auto;
+        transition:0.5s;
+    }
+    .nav-links ul li:hover::after{
+        width:100%;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+.text-box {
+    width: 90%;
+    color: rgb(199, 203, 246);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+}
+.text-box h1{
+    font-size:50px;
+    
+}
+.text-box p{
+        margin:10px 0 40px;
+        font-size:14px;
+        color:rgb(255, 255, 255);
+    }
+.hero-btn{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    border:1px solid white;
+    padding:12px 34px;                                                                                               
+    font-size:13px;
+    background:transparent;
+    position:relative;
+    cursor:pointer;
+    margin-top: -15px;
+}
+    .hero-btn:hover {
+        border: 1px solid rgb(131, 141, 241);
+        background: rgb(131, 141, 241);
+        transition: 1s;
+    }
+
+
+
+@media(max-width: 700px) {
+    .text-box h1 {
+        font-size: 24px;
+    }
+    .hideonmobile {
+        display: none !important;
+    }
+    .menu {
+        display: flex !important;
+    }
+    
+}
+
+        .menu{
+            display:none ;
+}
+        .header {
+            background-size: cover;
+            background-position: center;
+        }     
+        nav img {
+             margin-left: 5px;
+             margin-top:5px;
+             width:-20px;
+             height:auto;
+        }
+
+.sidebar{
+    display:none;
+}
+       
+        
+       
+
+@media(max-width: 700px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        right: -280px;
+        height: 100vh;
+        width: 250px;
+        background-color: rgb(131, 141, 241, 0.63);
+        backdrop-filter: blur(10px);
+        display: flex;
+        flex-direction: column;
+        z-index: 1000;
+        align-items: flex-start;
+        padding-left:0;
+        text-align:left;
+        padding-top: -50px;
+        transition: 0.5s;
+    }
+
+    .showsidebar {
+        display:flex !important;
+    }
+    .sidebar li a{
+    text-align:left;
+    width: 100%;
+    padding: 15px 25px;
+    display:block;
+    text-decoration:none;
+    }
+    .sidebar.showsidebar{
+        right:0;
+    }
+
+    .nav-links ul li::after {
+        display: none;
+    }
+
+    .sidebar li {
+        margin: 15px 0;
+        padding: 10px 20px;
+        display:flex;
+        justify-content:flex-start;
+        width:100%;
+        transition:background-color 0.3s ease;
+        cursor:pointer;
+        list-style:none;
+        text-align:left;
+    }
+    .sidebar li.active{
+        background-color:aliceblue;
+    }
+    .sidebar li.active a{
+        color:black;
+        font-weight: bold;
+    }
+    .sidebar li.active svg{
+        fill:black;
+    }
+    .sidebar li:hover:not(.active){
+        background-color: #ffffffef;
+    }
+
+    .nav-links ul li a {
+        display: block;
+        padding: 10px 20px;
+        font-size:17px;
+    }
+
+}
+
+
+    /*----- Products ------*/
+
+    .Products {
+        width: 90%;
+        margin: auto;
+        text-align: center;
+        padding-top: 100px;
+        font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    }
+
+    h1 {
+        font-size: 32px;
+        font-weight: 600;
+    }
+
+    p {
+        color: rgb(0, 0, 0);
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 22px;
+        padding: 10px;
+    }
+
+    .row {
+        margin-top: 5%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .Products-col {
+        flex-basis: 31%;
+        background: rgb(207, 239, 207);
+        border-radius: 10px;
+        margin-bottom: 5%;
+        padding: 20px 12px;
+        box-sizing: border-box;
+        transition: 0.5s;
+    }
+
+    h3 {
+        text-align: center;
+        font-weight: 600;
+        margin: 10px 0;
+    }
+
+    .Products-col:hover {
+        box-shadow: 0 0 20px 0px rgba(0,0,0,0.7);
+    }
+
+    @media(max-width: 700px) {
+        .row {
+            flex-direction: column;
+        }
+    }
+
+/*----- Services -------*/
+.Services {
+    text-align: center;
+    width:90%;
+    margin: auto;
+    padding-top: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+}
+
+
+.offer-col {
+    flex-direction: column;
+    flex: 1 1 30%;
+    flex-basis: 30%;
+    position: relative;
+    align-items: center;
+    padding: 20px 12px;
+    display: flex;
+}
+    .offer-col img {
+        width: 100%;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        display: block;
+
+    }
+    .row{
+        display:flex;
+        justify-content:space-between;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+.offer-col svg{
+    fill: green;
+}
+
+    /*---- Shop ---*/
+
+    .Shop {
+        width: 80%;
+        margin: auto;
+        text-align: center;
+        margin-top: -20px;
+        padding-top: 100px;
+        font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    }
+
+.Shop-col {
+    flex-basis: 31%;
+    flex: 1 1 30%;
+    border-radius: 10px;
+    margin-bottom: 2%;
+    position: relative;
+    font-family: Calibri;
+    flex-direction: column;
+    align-items: center;
+}
+
+        .Shop-col img {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            object-fit: cover;
+            flex-direction: column;
+            display: block;
+        }
+
+    .layer {
+        background: transparent;
+        height: 400px;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        font-family: Calibri;
+        transition: 0.5s;
+        border-radius: 10px;
+    }
+
+        .layer:hover {
+            background: rgb(131, 141, 241, 0.70);
+        }
+
+        .layer h3 {
+            width: 100%;
+            font-weight: 500;
+            color: white;
+            font-size: 26px;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            position: absolute;
+            opacity: 0;
+            transition: 0.5s;
+        }
+
+        .layer:hover h3 {
+            bottom: 49%;
+            opacity: 1;
+        }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    /*-----Testimonials--------*/
+
+    .Testimonials {
+        width: 90%;
+        margin: auto;
+        padding-top: 100px;
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+            background: #f5f5f5;
+    padding: 100px 0;
+    border-radius:10px;
+
+    }
+
+
+    .Testimonials-col {
+        flex-basis: 44%;
+        border-radius: 10px;
+        width:80%;
+        margin:auto;
+        margin-bottom: 2%;
+        text-align: left;
+        background: rgb(207, 239, 207);
+        padding: 25px;
+        box-sizing: border-box;
+        cursor: pointer;
+        display: flex;
+        align-items: flex-start;
+        font-family: Calibri;
+    }
+
+        .Testimonials-col p {
+            padding: 0;
+            margin-top: 0;
+        }
+
+        .Testimonials-col h3 {
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        .Testimonials-col img {
+            height: 40px;
+            width: 40px;
+            margin-left: 5px;
+            margin-right: 20px;
+            border-radius: 50%;
+        }
+
+                .row {
+          display:flex;
+          justify-content:space-between;
+          gap:20px;
+
+                }
+    /*-----call to action--------*/
+    .cta {
+        margin: 100px auto;
+        width: 80%;
+        padding: 90px 20px;
+        background-image: linear-gradient(rgb(72, 72, 74, 0.81), rgb(72, 72, 74, 0.81)),url('contact.jpg');
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        text-align: center;
+        font-family: Calibri;
+    }
+
+        .cta a {
+            display: inline-block;
+            padding: 12px 30px;
+        }
+
+        .cta h1 {
+            color: white;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+    @media(max-width: 700px) {
+        .cta h1 {
+            font-size: 20px;
+        }
+
+        .cta {
+            height: auto;
+            padding: 80px 10px;
+        }
+    }
+
+    /*---------footer-------*/
+    .footer {
+        width: 100%;
+        text-align: center;
+        padding: 30px 0;
+        font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    }
+
+        .footer h4 {
+            margin-bottom: 25px;
+            margin-top: 20px;
+            font-weight: 600;
+        }
+
+    .icons {
+        width: 100px;
+        gap: 5px;
+        margin: 0 5px;
+        height: 30px;
+        justify-content: center;
+        display: flex;
+        margin: 10px auto;
+    }
+
+        .icons svg {
+            width: 18px;
+            height: 18px;
+            vertical-align: middle;
+            position: relative;
+            top: 3px;
+            fill: #838df1;
+        }
+
+    .inline-icons {
+        width: 18px;
+        height: 18px;
+        vertical-align: middle;
+        position: relative;
+        top: 3px;
+    }
+
+ 
+
+
+
+
+
+     
+
+
+
+
